@@ -12,7 +12,7 @@ A clean, beginner friendly **CRUD** (Create, Read, Update, Delete) module built 
 ## 📸 Screenshots
 
 ![crud operation Screenshot 1](<Screenshot of crud operation.png>)
-
+![crud operation Screenshot 2](<Screenshot of crud operation (2).png>)
 ## 🛠️ Tech Stack
 - **PHP** & **Laravel**
 - **MySQL** (Migrations & Eloquent ORM)

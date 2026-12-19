@@ -31,3 +31,7 @@ A clean, beginner friendly **CRUD** (Create, Read, Update, Delete) module built 
 3. Run migrations:
    ```bash
    php artisan migrate
+4. Start the Laravel development server:
+
+```bash
+php artisan serve

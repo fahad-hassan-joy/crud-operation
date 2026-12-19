@@ -9,6 +9,9 @@ A clean, beginner friendly **CRUD** (Create, Read, Update, Delete) module built 
 - 📋 **Read:** View book listings and details.
 - ✏️ **Update:** Edit existing book records.
 - 🗑️ **Delete:** Remove records cleanly.
+## 📸 Screenshots
+
+![crud operation Screenshot 1](<Screenshot of crud operation.png>)
 
 ## 🛠️ Tech Stack
 - **PHP** & **Laravel**
